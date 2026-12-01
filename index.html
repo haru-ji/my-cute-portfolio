@@ -1,259 +1,245 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rizalyn Garcia | Graphic Designer & Calligraphy Artist</title>
-    <meta name="description" content="Portfolio of Rizalyn Garcia — graphic designer, digital artist, and calligraphy artist based in Parañaque City.">
-    <meta name="theme-color" content="#0a0a0e">
-    <link rel="icon" type="image/png" href="images/r_logo-bg.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css?v=4">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rizalyn Garcia — third-year Information Technology student at PUP Parañaque with a passion for web development, programming, and creative design.">
+  <meta name="theme-color" content="#fff8f0">
+  <title>Rizalyn Garcia ♡ Portfolio</title>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎀%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&amp;family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <a class="skip-link" href="#home">Skip to content</a>
-    <div class="nav-scrim" id="navScrim" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <nav class="navbar">
-        <div class="navbar-container">
-            <a href="#intro" class="logo-section" aria-label="RIZALYN — back to top">
-                <img src="images/r_logo-bg.png" alt="" class="logo">
-                <span class="logo-text">RIZALYN</span>
-            </a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="logo" href="#top">Rizalyn<span class="logo-heart" aria-hidden="true">♡</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav">
+          <li><a href="#work">work</a></li>
+          <li><a href="#about">about</a></li>
+          <li><a href="#achievements">wins</a></li>
+          <li><a class="nav-cta" href="#contact">say hi</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-            <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navRight">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-
-            <div class="nav-right" id="navRight">
-                <ul class="nav-menu" id="navMenu">
-                    <li><a href="#home" class="nav-link">Home</a></li>
-                    <li><a href="#about" class="nav-link">About Me</a></li>
-                    <li><a href="#projects" class="nav-link">Projects</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
-                </ul>
-                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode" title="Switch theme">
-                    <i class="fas fa-sun"></i>
-                </button>
-            </div>
+  <main id="main">
+    <section class="hero shell" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true">✿</span> hello, i'm</p>
+        <h1 id="hero-title">
+          Rizalyn Garcia
+          <span class="hero-sub">IT student &amp;<br><span class="highlight">creative developer</span> ♡</span>
+        </h1>
+        <p class="lede">I'm a third-year Information Technology student at PUP Parañaque with a passion for web development, programming, and creative design. I love building websites and applications — and finding little ways to blend tech with art.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#work">see my work <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#contact">say hi <span aria-hidden="true">♡</span></a>
         </div>
-    </nav>
+        <ul class="stickers" aria-label="A few quick facts">
+          <li class="sticker sticker-mint">✿ PUP Parañaque</li>
+          <li class="sticker sticker-butter">★ open to opportunities</li>
+        </ul>
+      </div>
 
-    <section id="intro" class="intro">
-        <div class="intro-glow" aria-hidden="true"></div>
-        <div class="intro-content">
-            <p class="intro-kicker">My Portfolio</p>
-            <h1 class="intro-name">RIZALYN GARCIA</h1>
-            <p class="intro-sub">Graphic Designer &amp; Calligraphy Artist</p>
+      <div class="hero-art">
+        <span class="blob-backdrop" aria-hidden="true"></span>
+        <div class="avatar-frame">
+          <svg class="avatar-doodle" viewBox="0 0 220 220" aria-hidden="true" focusable="false">
+            <circle cx="110" cy="112" r="72" fill="#fff6f2" stroke="#4b3550" stroke-width="4"/>
+            <g transform="rotate(-12 110 46)">
+              <path d="M110 32c-10-16-34-10-30 8 3 14 20 20 30 26 10-6 27-12 30-26 4-18-20-24-30-8Z" fill="#ffc2cf" stroke="#4b3550" stroke-width="4" stroke-linejoin="round"/>
+            </g>
+            <path d="M72 100c6 8 14 8 20 0" fill="none" stroke="#4b3550" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M128 100c6 8 14 8 20 0" fill="none" stroke="#4b3550" stroke-width="4.5" stroke-linecap="round"/>
+            <circle cx="62" cy="122" r="10" fill="#ffc2cf" opacity=".85"/>
+            <circle cx="158" cy="122" r="10" fill="#ffc2cf" opacity=".85"/>
+            <path d="M96 128c8 10 20 10 28 0" fill="none" stroke="#4b3550" stroke-width="4.5" stroke-linecap="round"/>
+          </svg>
+          <img src="images/avatar.jpg" alt="Portrait of Rizalyn Garcia" onerror="this.style.display='none'">
         </div>
-        <a class="intro-scroll" href="#home">Scroll to explore <span aria-hidden="true">↓</span></a>
+        <span class="floatie floatie-1" aria-hidden="true">🎀</span>
+        <span class="floatie floatie-2" aria-hidden="true">🌸</span>
+        <span class="floatie floatie-3" aria-hidden="true">✨</span>
+        <span class="floatie floatie-4" aria-hidden="true">🍓</span>
+        <span class="avatar-note" aria-hidden="true">that's me!</span>
+      </div>
     </section>
 
-    <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <p class="hero-badge"><span class="badge-dot" aria-hidden="true"></span> Based in Parañaque City</p>
-                <p class="hero-greeting">Hi! I'm</p>
-                <h2 class="hero-name">RIZALYN GARCIA</h2>
-                <p class="hero-title">
-                    <span class="typing-text"></span><span class="typing-cursor" aria-hidden="true"></span>
-                </p>
-                <p class="hero-description">
-                    Bringing ideas to life by blending technology, creativity, and digital art.
-                </p>
-
-                <div class="hero-actions">
-                    <!-- /fix this button still does nothing, make it jump to #contact -->
-                    <button class="cta-button" type="button">Let's talk <span aria-hidden="true">→</span></button>
-                    <div class="social-icons">
-                        <a href="https://www.facebook.com/share/18MTjNXgWJ/" target="_blank" rel="noopener noreferrer" class="social-icon" title="Facebook" aria-label="Facebook">
-                            <i class="fab fa-facebook-f" aria-hidden="true"></i>
-                        </a>
-                        <a href="https://www.instagram.com/rzln.dg?igsh=b3lkanhpbHNwZzFn" target="_blank" rel="noopener noreferrer" class="social-icon" title="Instagram" aria-label="Instagram">
-                            <i class="fab fa-instagram" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="hero-image">
-                <div class="image-wrapper">
-                    <img src="images/frontpic.png" alt="Portrait of Rizalyn Garcia" class="profile-image">
-                </div>
-            </div>
-
-            <div class="blob blob-1" aria-hidden="true"></div>
-            <div class="blob blob-2" aria-hidden="true"></div>
-            <div class="blob blob-3" aria-hidden="true"></div>
+    <section class="section shell" id="work" aria-labelledby="work-title">
+      <header class="section-head reveal">
+        <div>
+          <p class="eyebrow"><span aria-hidden="true">✧</span> the good stuff</p>
+          <h2 id="work-title">selected works</h2>
         </div>
+        <p class="section-note">three little corners of the internet, built with love (and lots of learning).</p>
+      </header>
+
+      <ul class="gallery">
+        <li class="project">
+          <figure class="polaroid">
+            <div class="media">
+              <span class="media-hint" aria-hidden="true"><span aria-hidden="true">🌸</span>drop <code>project-1.jpg</code> here</span>
+              <img src="images/project-1.jpg" alt="My To-Do List project screenshot" loading="lazy" onerror="this.style.display='none'">
+            </div>
+            <figcaption>
+              <h3>My To-Do List</h3>
+              <p>web app · javascript</p>
+              <span class="project-desc">A cozy daily planner with add, edit, complete and delete — saved right in your browser.</span>
+              <a class="project-link" href="https://haru-ji.github.io/to-do-list-website/" target="_blank" rel="noopener noreferrer">visit live site <span aria-hidden="true">↗</span></a>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="project">
+          <figure class="polaroid">
+            <div class="media">
+              <span class="media-hint" aria-hidden="true"><span aria-hidden="true">☁️</span>drop <code>project-2.jpg</code> here</span>
+              <img src="images/project-2.jpg" alt="Cloud Nine Weather project screenshot" loading="lazy" onerror="this.style.display='none'">
+            </div>
+            <figcaption>
+              <h3>Cloud Nine Weather</h3>
+              <p>weather app · api</p>
+              <span class="project-desc">A soft little weather app with current conditions, a 24-hour forecast and a seven-day outlook.</span>
+              <a class="project-link" href="https://haru-ji.github.io/cloud-nine-weather/" target="_blank" rel="noopener noreferrer">visit live site <span aria-hidden="true">↗</span></a>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="project">
+          <figure class="polaroid">
+            <div class="media">
+              <span class="media-hint" aria-hidden="true"><span aria-hidden="true">🌷</span>drop <code>project-3.jpg</code> here</span>
+              <img src="images/project-3.jpg" alt="Butter and Bloom project screenshot" loading="lazy" onerror="this.style.display='none'">
+            </div>
+            <figcaption>
+              <h3>Butter &amp; Bloom</h3>
+              <p>restaurant website · design</p>
+              <span class="project-desc">A pastel garden-kitchen website with a seasonal menu and fresh flowers on every table.</span>
+              <a class="project-link" href="https://haru-ji.github.io/butter-and-bloom/" target="_blank" rel="noopener noreferrer">visit live site <span aria-hidden="true">↗</span></a>
+            </figcaption>
+          </figure>
+        </li>
+      </ul>
     </section>
 
-    <section id="about" class="about">
-        <div class="container">
-            <div class="section-head reveal">
-                <p class="section-kicker">01 — About</p>
-                <h2 class="section-title">About Me</h2>
-            </div>
-
-            <div class="about-container reveal">
-                <div class="about-image">
-                    <img src="images/formalpic.jpg" alt="Rizalyn Garcia" class="about-img" decoding="async">
-                </div>
-
-                <div class="about-content">
-                    <h3>Creative Designer &amp; Digital Artist</h3>
-                    <p>
-                        Welcome! I'm RIZALYN, a passionate graphic designer and digital artist with a keen eye for
-                        creating visually stunning designs. With years of experience in branding, illustration, and UI/UX design,
-                        I transform creative visions into beautiful digital realities.
-                    </p>
-                    <p>
-                        My expertise lies in blending technology with creativity to produce meaningful and impactful designs
-                        that resonate with audiences and drive results.
-                    </p>
-
-                    <h3 class="skills-title">Skills</h3>
-                    <div class="skills-grid">
-                        <div class="skill-tag">Graphic Design</div>
-                        <div class="skill-tag">Digital Illustration</div>
-                        <div class="skill-tag">Branding</div>
-                        <div class="skill-tag">UI/UX Design</div>
-                        <div class="skill-tag">Photo Editing</div>
-                        <div class="skill-tag">Web Design</div>
-                    </div>
-                </div>
-            </div>
+    <section class="section shell" id="about" aria-labelledby="about-title">
+      <div class="about-card reveal">
+        <span class="about-badge" aria-hidden="true">✿</span>
+        <div class="about-copy">
+          <p class="eyebrow">a lil about me</p>
+          <h2 id="about-title">code meets<br><span class="highlight highlight-lav">creativity.</span></h2>
+          <p>I'm Rizalyn, a third-year Information Technology student at PUP Parañaque with a passion for web development, programming, and creative design. I enjoy building websites and applications while exploring ways to combine technology and creativity.</p>
+          <p>Outside coding, I spend my time doing calligraphy, arts and crafts, and learning new things.</p>
+          <div class="toolbox">
+            <p class="toolbox-title">tools &amp; technologies ♡</p>
+            <dl class="tool-groups">
+              <div class="tool-group">
+                <dt>programming</dt>
+                <dd>Python, Java, JavaScript, PHP</dd>
+              </div>
+              <div class="tool-group">
+                <dt>web development</dt>
+                <dd>HTML, CSS</dd>
+              </div>
+              <div class="tool-group">
+                <dt>database</dt>
+                <dd>MySQL, phpMyAdmin</dd>
+              </div>
+              <div class="tool-group">
+                <dt>frameworks &amp; libraries</dt>
+                <dd>Tkinter, Kivy</dd>
+              </div>
+              <div class="tool-group">
+                <dt>development tools</dt>
+                <dd>Visual Studio Code</dd>
+              </div>
+              <div class="tool-group">
+                <dt>creative tools</dt>
+                <dd>Canva</dd>
+              </div>
+            </dl>
+          </div>
         </div>
+        <aside class="facts" aria-label="Currently">
+          <p class="facts-title">currently ♡</p>
+          <ul>
+            <li><span class="fact-emoji" aria-hidden="true">🎓</span><span><strong>studying</strong>BS Information Technology · PUP Parañaque</span></li>
+            <li><span class="fact-emoji" aria-hidden="true">✍️</span><span><strong>creating</strong>calligraphy &amp; arts and crafts</span></li>
+            <li><span class="fact-emoji" aria-hidden="true">💻</span><span><strong>learning</strong>web development &amp; new tech</span></li>
+            <li><span class="fact-emoji" aria-hidden="true">🌷</span><span><strong>open to</strong>internships, collabs &amp; opportunities</span></li>
+          </ul>
+        </aside>
+      </div>
     </section>
 
-    <section id="projects" class="projects">
-        <div class="container">
-            <div class="section-head reveal">
-                <p class="section-kicker">02 — Selected Work</p>
-                <h2 class="section-title">Projects</h2>
-            </div>
+    <section class="section shell" id="achievements" aria-labelledby="achievements-title">
+      <header class="section-head reveal">
+        <div>
+          <p class="eyebrow"><span aria-hidden="true">✧</span> little wins</p>
+          <h2 id="achievements-title">achievements &amp; recognition</h2>
         </div>
+        <p class="section-note">certifications, milestones, and little moments worth celebrating.</p>
+      </header>
 
-        <div class="projects-carousel">
-            <div class="projects-track">
-                <article class="project-card">
-                    <img src="images/1.png" alt="Brand identity project preview 1" class="project-image" decoding="async">
-                </article>
-                <article class="project-card">
-                    <img src="images/2.png" alt="Brand identity project preview 2" class="project-image" decoding="async">
-                </article>
-                <article class="project-card">
-                    <img src="images/3.png" alt="Brand identity project preview 3" class="project-image" decoding="async">
-                </article>
-                <!-- /fix Lucy.png.png and pizza.png.png have the extension twice, works but looks sloppy -->
-                <article class="project-card">
-                    <img src="images/Lucy.png.png" alt="Lucy project preview" class="project-image" decoding="async">
-                </article>
-                <article class="project-card">
-                    <img src="images/pizza.png.png" alt="Pizza project preview" class="project-image" decoding="async">
-                </article>
-                <!-- /dont touch this whole second batch is the loop copy, delete it and the carousel shows a gap -->
-                <article class="project-card" aria-hidden="true">
-                    <img src="images/1.png" alt="" class="project-image" decoding="async">
-                </article>
-                <article class="project-card" aria-hidden="true">
-                    <img src="images/2.png" alt="" class="project-image" decoding="async">
-                </article>
-                <article class="project-card" aria-hidden="true">
-                    <img src="images/3.png" alt="" class="project-image" decoding="async">
-                </article>
-                <article class="project-card" aria-hidden="true">
-                    <img src="images/Lucy.png.png" alt="" class="project-image" decoding="async">
-                </article>
-                <article class="project-card" aria-hidden="true">
-                    <img src="images/pizza.png.png" alt="" class="project-image" decoding="async">
-                </article>
-            </div>
-        </div>
+      <ul class="achievements">
+        <li class="achievement-card reveal">
+          <span class="achievement-icon" aria-hidden="true">🎖️</span>
+          <h3>TESDA Certified</h3>
+          <p class="achievement-sub">Computer Systems Servicing (CSS)</p>
+          <p class="achievement-text">Technical certification demonstrating knowledge and skills in computer systems servicing.</p>
+        </li>
+        <li class="achievement-card reveal">
+          <span class="achievement-icon" aria-hidden="true">🌟</span>
+          <h3>Best in Work Immersion</h3>
+          <p class="achievement-sub">Senior High School</p>
+          <p class="achievement-text">Recognized for outstanding performance during Senior High School work immersion.</p>
+        </li>
+        <li class="achievement-card reveal">
+          <span class="achievement-icon" aria-hidden="true">📚</span>
+          <h3>Library Encoder</h3>
+          <p class="achievement-sub">Neumann Academy Inc.</p>
+          <p class="achievement-text">Gained professional experience in data entry, information management, and library record organization.</p>
+        </li>
+      </ul>
     </section>
 
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="section-head reveal">
-                <p class="section-kicker">03 — Contact</p>
-                <h2 class="section-title">Get In Touch</h2>
-            </div>
-
-            <div class="contact-container">
-                <div class="contact-form-wrapper reveal">
-                    <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
-                        <!-- /dont touch this key is public on purpose, it can only send mail to my inbox -->
-                        <input type="hidden" name="access_key" value="34a8ccb7-c961-4a55-abaf-a0234cc87d1e">
-                        <input type="hidden" name="subject" value="RG PORTFOLIO">
-                        <input type="hidden" name="from_name" value="RG PORTFOLIO">
-                        <!-- /dont touch this is the honeypot, people never see it but bots tick it -->
-                        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display: none;">
-                        <div class="form-group">
-                            <label class="sr-only" for="name">Your Name</label>
-                            <input type="text" id="name" name="name" placeholder="Your Name" autocomplete="name" maxlength="60" pattern="[A-Za-zÀ-ÖØ-öø-ÿ]+(?:[ '\-][A-Za-zÀ-ÖØ-öø-ÿ]+)*" title="Use letters, spaces, apostrophes, or hyphens only" required>
-                        </div>
-                        <div class="form-group">
-                            <label class="sr-only" for="email">Your Email</label>
-                            <input type="email" id="email" name="email" placeholder="Your Email" autocomplete="email" required>
-                        </div>
-                        <div class="form-group">
-                            <label class="sr-only" for="message">Your Message</label>
-                            <textarea id="message" name="message" rows="6" placeholder="Your Message" required></textarea>
-                        </div>
-                        <button type="submit" class="submit-button">Send Message</button>
-                    </form>
-                </div>
-
-                <div class="contact-info reveal">
-                    <h3>Contact Information</h3>
-                    <div class="info-item">
-                        <i class="fas fa-envelope" aria-hidden="true"></i>
-                        <div>
-                            <p class="info-label">Email</p>
-                            <a href="mailto:rizalyngarcia93@gmail.com">rizalyngarcia93@gmail.com</a>
-                        </div>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-phone" aria-hidden="true"></i>
-                        <div>
-                            <p class="info-label">Phone</p>
-                            <!-- /fix tel: with a leading 0 only works inside PH, use +63 for anything else -->
-                            <a href="tel:09668341793">09668341793</a>
-                        </div>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
-                        <div>
-                            <p class="info-label">Location</p>
-                            <a href="https://www.google.com/maps/search/San+Antonio+Valley+1,+Paranaque+City" target="_blank" rel="noopener noreferrer">San Antonio Valley 1, Parañaque City</a>
-                        </div>
-                    </div>
-
-                    <div class="social-links">
-                        <a href="https://www.facebook.com/share/18MTjNXgWJ/" target="_blank" rel="noopener noreferrer" class="social-link" title="Facebook" aria-label="Facebook">
-                            <i class="fab fa-facebook-f" aria-hidden="true"></i>
-                        </a>
-                        <a href="https://www.instagram.com/rzln.dg?igsh=b3lkanhpbHNwZzFn" target="_blank" rel="noopener noreferrer" class="social-link" title="Instagram" aria-label="Instagram">
-                            <i class="fab fa-instagram" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
+    <section class="section shell" id="contact" aria-labelledby="contact-title">
+      <div class="contact-card reveal">
+        <span class="contact-deco" aria-hidden="true">💌</span>
+        <p class="eyebrow">let's connect</p>
+        <h2 id="contact-title">got a <span class="highlight">project in mind?</span></h2>
+        <p>Have a project, collaboration, or opportunity in mind? Feel free to reach out. I'd be happy to connect and share ideas!</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:rizalyngarcia93@gmail.com">email me ♡</a>
+          <button class="btn btn-ghost" type="button" data-copy="rizalyngarcia93@gmail.com">copy email</button>
         </div>
+        <ul class="socials" aria-label="Social links">
+          <li><a href="https://www.linkedin.com/in/garcia-rizalyn-d-811b60418/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.facebook.com/share/1dd1mL7sjM/" target="_blank" rel="noopener noreferrer">Facebook <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.instagram.com/rzln.dg" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
     </section>
+  </main>
 
-    <footer class="footer">
-        <div class="container footer-inner">
-            <p>&copy; <span id="year">2026</span> RIZALYN. All rights reserved.</p>
-            <a href="#intro" class="footer-top">Back to top <span aria-hidden="true">↑</span></a>
-        </div>
-    </footer>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>© <span id="year">2026</span> Rizalyn Garcia</p>
+      <p>made with <span class="heart" aria-hidden="true">♡</span>, code &amp; calligraphy</p>
+    </div>
+  </footer>
 
-    <script src="script.js?v=4"></script>
+  <dialog class="lightbox" id="lightbox" aria-label="Project image preview">
+    <button class="lightbox-close" type="button" aria-label="Close preview">✕</button>
+    <img alt="">
+  </dialog>
+
+  <script src="script.js"></script>
 </body>
 </html>

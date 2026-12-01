@@ -1,52 +1,38 @@
-# Rizalyn Garcia — Portfolio
+# ♡ cutesy portfolio
 
-Hey! This is the source for my personal portfolio. I'm Rizalyn, a graphic
-designer and calligraphy artist based in Parañaque City. The site is where I
-keep a few of my projects, a short bio, and my contact details.
+A no-build, one-page portfolio for Rizalyn Garcia. Open `index.html` in a browser — done.
 
-## What's in here
+## Images
 
-- `index.html` — the page itself
-- `style.css` — the purple and gray theme, dark/light mode, and responsive layout
-- `script.js` — theme toggle, mobile menu, typing text, and the contact form
-- `images/` — project shots and photos
-- `assets/` — older setup notes I still keep around
+The three project screenshots are already in `images/`:
 
-No frameworks and no build step. Open `index.html` in a browser and it runs.
+| File | Project |
+| --- | --- |
+| `project-1.jpg` | My To-Do List |
+| `project-2.jpg` | Cloud Nine Weather |
+| `project-3.jpg` | Butter & Bloom |
 
-## Running it
+The only optional image left is:
 
-1. Download or clone this repo.
-2. Open `index.html` in your browser.
-3. That's it.
+| File | Where it shows |
+| --- | --- |
+| `avatar.jpg` | hero portrait (the cute doodle shows until you add one) |
 
-If you're editing, a small local server is nicer than double-clicking the file:
+If an image is missing, the site shows a pastel placeholder, so the layout always looks finished.
 
-```bash
-python -m http.server 8000
-```
+To replace a screenshot, keep the same filename and drop it into `images/` — around 1440 × 900 (landscape) looks best.
 
-Then go to `http://localhost:8000`.
+## Make it yours
 
-## Editing notes
+- **`index.html`** — name, bio, project titles, links, email and social links (look for the ✏️ comments).
+- **`styles.css`** — every color and font lives in CSS variables at the top, inside `@layer tokens`.
+- **`script.js`** — footer year, copy-email button, and the click-to-zoom lightbox. Nothing to install.
 
-- Colors, fonts, and spacing are at the top of `style.css` under `:root` and
-  `body.light-theme`.
-- The contact form uses [Web3Forms](https://web3forms.com/). The access key in
-  `index.html` is meant to be public — it can only send mail to my address.
-- The project strip is a CSS marquee. The second set of cards in `index.html`
-  is a duplicate so the loop doesn't show a gap.
-- The theme choice is saved in `localStorage`.
-- The old `light-mode-fixes.css` is gone; light mode now lives in `style.css`.
+## Cute details included
 
-## Notes I left in the code
-
-I marked the fragile bits with `/fix` comments, and the parts that look odd but
-are doing a job with `/dont touch this` — the duplicated project cards, the
-Web3Forms honeypot field, the carousel math, and the name-letter hover.
-
-## Contact
-
-- Email: rizalyngarcia93@gmail.com
-- Facebook: https://www.facebook.com/share/18MTjNXgWJ/
-- Instagram: https://www.instagram.com/rzln.dg
+- Soft pastel palette, polka-dot background, floating stickers
+- Tilted polaroid gallery with tape and hover lift
+- Click a project image to open a lightbox (Esc closes it)
+- “Visit live site” links for all three projects
+- Achievements &amp; recognition cards for TESDA, work immersion, and library experience
+- Scroll reveals, mobile-friendly layout, reduced-motion support
