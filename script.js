@@ -57,4 +57,18 @@
       lightboxImage.alt = "";
     });
   }
+  // soft click for buttons
+  const clickSound = new Audio("Audio/click.wav");
+  clickSound.preload = "auto";
+  clickSound.volume = 0.35;
+
+  document.addEventListener("click", (event) => {
+    const control = event.target.closest?.(
+      "button, a.btn, .nav a, .project-link, .socials a"
+    );
+    if (!control) return;
+
+    clickSound.currentTime = 0;
+    clickSound.play().catch(() => {});
+  });
 })();
